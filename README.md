@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3200&pause=900&color=00F7FF&center=true&vCenter=true&multiline=false&repeat=true&width=900&lines=Cybersecurity+Professional;AI-Powered+Defense+Systems+Developer;Phishing+%7C+Deepfake+%7C+Industrial+Anomaly+Detection;Building+Real-Time+Security+Tools)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3200&pause=900&color=00F7FF&center=true&vCenter=true&multiline=false&repeat=true&width=900&lines=Cybersecurity[...]
 
 <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
 
@@ -203,6 +203,7 @@ class VulnScanner:
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-shivu--07-181717?style=for-the-badge&logo=github)](https://github.com/shivu-07)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shivalingayya--yadrami-297267297-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivalingayya-yadrami-297267297)
 ![Open To Collaborate](https://img.shields.io/badge/Open%20to-Cybersecurity%20Collaborations-00F7FF?style=for-the-badge)
 ![Current Build](https://img.shields.io/badge/Now%20Building-AI%20Security%20Systems-success?style=for-the-badge)
 
@@ -219,5 +220,5 @@ class VulnScanner:
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00F7FF&height=140&section=footer&text=SHIVU-07%20%7C%20CYBER%20DEFENSE%20LAB&fontSize=30&fontColor=ffffff&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00F7FF&height=140&section=footer&text=SHIVU-07%20%7C%20CYBER%20DEFENSE%20LAB&fontSize=30&fontColor=ffffff&animation=[...]"
 </div>
