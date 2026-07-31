@@ -203,7 +203,7 @@ class VulnScanner:
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-shivu--07-181717?style=for-the-badge&logo=github)](https://github.com/shivu-07)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shivalingayya--yadrami-297267297-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivalingayya-yadrami-297267297)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivalingayya%20Yadrami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivalingayya-yadrami-297267297/)
 ![Open To Collaborate](https://img.shields.io/badge/Open%20to-Cybersecurity%20Collaborations-00F7FF?style=for-the-badge)
 ![Current Build](https://img.shields.io/badge/Now%20Building-AI%20Security%20Systems-success?style=for-the-badge)
 
