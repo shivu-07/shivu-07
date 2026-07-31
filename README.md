@@ -2,8 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3200&pause=900&color=00F7FF&center=true&vCenter=true&multiline=false&repeat=true&width=900&lines=Cybersecurity[...]
-
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3200&pause=900&color=00F7FF&center=true&vCenter=true&multiline=false&repeat=true&width=900&lines=Cybersecurity%20Engineer;AI%20Security%20Builder;Threat%20Hunter;Secure%20By%20Design)](https://git.io/typing-svg)
 <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=SECURE%20BY%20DESIGN&fontSize=42&color=0:0D1117,100:00F7FF&stroke=00F7FF&fontColor=ffffff"/>
